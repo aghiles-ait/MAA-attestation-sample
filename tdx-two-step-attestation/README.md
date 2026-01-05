@@ -54,9 +54,6 @@ make
 # Attest with Microsoft Azure Attestation (MAA)
 ./TdxTwoStepAttest -c ../maa_config.json
 
-# Attest with Intel Trust Authority (Amber)
-./TdxTwoStepAttest -c ../amber_config.json
-
 # Show help
 ./TdxTwoStepAttest -h
 ```
@@ -71,17 +68,6 @@ make
   "attestation_provider": "maa",
   "enable_metrics": true,
   "output_filename": "tdx_quote.bin"
-}
-```
-
-### Amber/Intel Trust Authority Configuration (`amber_config.json`)
-
-```json
-{
-  "attestation_url": "https://api.trustauthority.intel.com/appraisal/v1/attest",
-  "attestation_provider": "amber",
-  "api_key": "YOUR_API_KEY_HERE",
-  "enable_metrics": true
 }
 ```
 
@@ -172,7 +158,6 @@ MAA-attestation-sample/
     ├── CMakeLists.txt          # Build configuration
     ├── main.cpp                # Main application with two-step attestation
     ├── maa_config.json         # MAA configuration
-    ├── amber_config.json       # Intel Trust Authority configuration
     ├── README.md               # This file
     └── src/
         ├── AttestClient.h      # Step 2: VerifyEvidence implementation
