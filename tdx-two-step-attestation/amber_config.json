@@ -1,0 +1,14 @@
+{
+  "attestation_url": "https://api.trustauthority.intel.com/appraisal/v1/attest",
+  "attestation_provider": "amber",
+  "api_key": "YOUR_INTEL_TRUST_AUTHORITY_API_KEY",
+  "enable_metrics": true,
+  "claims": {
+    "user-claims": {
+      "client-payload": {
+        "nonce": "unique-session-identifier"
+      }
+    }
+  }
+}
+

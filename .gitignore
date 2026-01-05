@@ -1,0 +1,32 @@
+# Build directory
+build/
+
+# Compiled binary
+TdxTwoStepAttest
+
+# Output files
+*.bin
+metrics.json
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Downloaded dependencies (from install.sh)
+libssl*.deb
+
+# Keep the azguestattestation package in installation/package/
+!installation/package/*.deb
+
+# OS generated files
+.DS_Store
+Thumbs.db
